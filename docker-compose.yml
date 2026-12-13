@@ -3,6 +3,5 @@ services:
     image: wardy784/erugo:0.5
     restart: unless-stopped
     volumes:
-      - ./erugo-storage:/var/www/html/storage # Use a dedicated folder
-    ports:
-      - "9998:80"
+      - ./erugo-storage:/var/www/html/storage
+      - ./erugo-db-backups:/var/www/html/storage/app/backups
